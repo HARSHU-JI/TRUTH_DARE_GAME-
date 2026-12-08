@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050505">
+    <title>Truth or Dare | Developer Harsh</title>
+    <link rel="stylesheet" href="css.style.css">
+</head>
+<body>
+
+    <div class="watermark">DEVELOPER HARSH</div>
+
+    <!-- SETUP SCREEN -->
+    <section id="setupScreen" class="screen">
+        <div class="setup-card">
+            <div class="logo">T<span>&</span>D</div>
+            <h1>TRUTH <span>OR</span> DARE</h1>
+            <p class="subtitle">THE ULTIMATE PARTY GAME</p>
+
+            <label for="playerCount">SELECT PLAYERS</label>
+            <select id="playerCount">
+                <option value="2">2 Players</option>
+                <option value="3">3 Players</option>
+                <option value="4" selected>4 Players</option>
+                <option value="5">5 Players</option>
+                <option value="6">6 Players</option>
+                <option value="7">7 Players</option>
+                <option value="8">8 Players</option>
+                <option value="9">9 Players</option>
+                <option value="10">10 Players</option>
+            </select>
+
+            <div id="nameInputs" class="name-inputs"></div>
+
+            <button id="startGame" class="start-btn">
+                START GAME <span>➜</span>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- GAME SCREEN -->
+    <section id="gameScreen" class="screen hidden">
+
+        <header class="game-header">
+            <div>
+                <div class="small-title">WELCOME TO</div>
+                <h2>TRUTH <span>OR</span> DARE</h2>
+            </div>
+
+            <button id="editPlayers" class="edit-btn">
+                ✎ PLAYERS
+            </button>
+        </header>
+
+        <div class="game-info">
+            <span id="playerCountText">4 PLAYERS</span>
+            <span class="live-dot"></span>
+            <span>OFFLINE MODE</span>
+        </div>
+
+
+        <!-- SPINNER -->
+        <div class="spinner-area">
+
+            <div class="spinner" id="spinner">
+
+                <div class="outer-glow"></div>
+
+                <!-- Fixed colourful circular ring -->
+                <div class="color-ring"></div>
+
+                <div class="inner-ring"></div>
+
+                <!-- Player names are arranged around the circle -->
+                <div id="playerNames" class="player-names"></div>
+
+                <!-- Only this pointer rotates -->
+                <div class="pointer" id="pointer">
+                    <div class="pointer-shaft"></div>
+                    <div class="pointer-tip"></div>
+                </div>
+
+                <!-- Fixed centre hub -->
+                <div class="center-hub">
+                    <div class="hub-inner">SPIN</div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="instruction" id="instruction">
+            PRESS SPIN AND LET FATE DECIDE
+        </div>
+
+
+        <button id="spinBtn" class="spin-btn">
+            <span>✦</span> SPIN NOW <span>✦</span>
+        </button>
+
+
+        <!-- SELECTED PLAYER -->
+        <div id="resultBox" class="result-box hidden">
+            <p>THE SPINNER CHOSE</p>
+            <h2 id="selectedPlayer">PLAYER 1</h2>
+            <p class="choose-text">MAKE YOUR CHOICE</p>
+
+            <div class="choice-buttons">
+
+                <button id="truthBtn" class="choice-btn truth-btn">
+                    <span class="choice-icon">?</span>
+                    <span>TRUTH</span>
+                </button>
+
+                <button id="dareBtn" class="choice-btn dare-btn">
+                    <span class="choice-icon">⚡</span>
+                    <span>DARE</span>
+                </button>
+
+            </div>
+        </div>
+
+
+        <!-- FINAL CHOICE -->
+        <div id="choiceResult" class="choice-result hidden">
+            <div id="choiceIcon" class="final-icon">?</div>
+            <h2 id="choiceTitle">TRUTH!</h2>
+            <p id="choiceDescription">YOUR TURN TO ANSWER!</p>
+            <button id="nextRound" class="next-btn">NEXT ROUND ➜</button>
+        </div>
+
+        <footer>
+            MADE WITH ♥ BY <span>HARSH</span>
+        </footer>
+
+    </section>
+
+
+    <!-- SOUND FILES -->
+    <audio id="startSound" src="assets/game-start.mp3" preload="auto"></audio>
+    <audio id="spinSound" src="assets/spin.mp3" preload="auto"></audio>
+    <audio id="choiceSound" src="assets/truth-dare.mp3" preload="auto"></audio>
+
+
+    <script src="js.script.js"></script>
+</body>
+</html>
