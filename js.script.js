@@ -329,7 +329,7 @@ truthBtn.addEventListener("click", () => {
 
     if (currentPlayer === null) return;
 
-    playSound(choiceSound);
+   
 
     resultBox.classList.add("hidden");
 
@@ -354,8 +354,7 @@ dareBtn.addEventListener("click", () => {
 
     if (currentPlayer === null) return;
 
-    playSound(choiceSound);
-
+   
     resultBox.classList.add("hidden");
 
     choiceResult.classList.remove("hidden");
@@ -428,4 +427,4 @@ editPlayers.addEventListener("click", () => {
 });
 
 startSound.loop = true;
-startSound.volume = 0.12; // 0થી 1 સુધી; અહીં લગભગ 12%
+startSound.volume = 0.05; // 0થી 1 સુધી; અહીં લગભગ 12%
